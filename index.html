@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>113403547 Heading Styles</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            padding: 20px; /* 讓整體距離網頁邊緣有一點空間 */
+        }
+
+        /* 建立一個容器來限制寬度，讓排版維持在左上角且不會太長 */
+        .box {
+            width: 450px; /* 限制最大寬度，數字可以自由微調 */
+            padding: 20px 30px;
+            background-color: white;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2); /* 加上跟截圖類似的灰色陰影 */
+        }
+
+        h1 {
+            text-decoration: overline;
+            text-shadow: 3px 3px 0px lightpink;
+            margin-top: 0; /* 消除預設的上邊距，讓它貼齊卡片頂部 */
+        }
+
+        h2 {
+            font-style: italic;
+            padding: 5px;
+            border: 1px solid black;
+            outline: 3px solid #cccc00;
+            margin-top: 30px;
+        }
+
+        h3 {
+            text-align: right; /* 會對齊在 450px 容器的最右邊 */
+            text-decoration: underline;
+            margin-top: 30px;
+            margin-bottom: 0; /* 消除預設的下邊距 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>This is heading 1</h1>
+        <h2>This is heading 2</h2>
+        <h3>This is heading 3</h3>
+    </div>
+
+</body>
+</html>
